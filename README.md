@@ -115,7 +115,7 @@ If Foglio is useful to you, a ⭐ on GitHub helps other Mac users find it.
   PNG; shows the size before and after). Every change is one undo step.
 - Printing: fit all columns on one page, optional gridlines, orientation and paper from the Print panel;
   pictures and charts are printed (and exported to PDF) with the cells.
-- UI in English and Italian.
+- UI in English, Italian and Simplified Chinese (zh-Hans).
 
 **Files**
 - `.xlsx` read/write with formatting (fonts, fills, borders, number formats, merges, column widths,
@@ -373,3 +373,21 @@ l'immagine disco `build/Foglio-<versione>.dmg`.
 
 Licenza: MIT oppure Apache-2.0, a tua scelta. I contributi sono benvenuti, e se Foglio ti è utile
 lascia una ⭐ su GitHub: aiuta altri utenti Mac a trovarlo.
+
+---
+
+## 简体中文
+
+**Foglio** 是一款轻量、原生的 macOS 电子表格应用，开源，使用 Swift/AppKit 编写，计算引擎为基于 [IronCalc](https://github.com/ironcalc/IronCalc) 的 Rust 核心，目标是快速、小巧且兼容 Excel。
+
+- 原生 Mac 应用（AppKit），非 Electron。免费、无需账号、没有广告。
+- 打开并保存 `.xlsx` 和 `.xlsm`（宏保留在文件中但不会被执行）、`.csv` 和 `.tsv`；也能打开 `.xltx`/`.xltm`/`.xlt` 模板、`.xls`、`.xlsb` 和 `.ods`。
+- 约 500 个 Excel 函数（打过补丁的 IronCalc 引擎），界面支持英文、意大利文和简体中文。
+- 单一通用二进制（Apple silicon 与 Intel）：下载约 7.7 MB，约 0.24 s 启动，空白工作簿约 58 MB 内存。
+
+最新版本：**1.0.3**（[下载 DMG](https://github.com/GetFoglio/foglio/releases/download/v1.0.3/Foglio-1.0.3.dmg)）。
+已覆盖日常表格使用；尚不支持真正的数据透视表和密码保护文件，也不执行宏，重要文件请先备份。网站：[getfoglio.app](https://getfoglio.app/)。
+
+**编译：** 安装 Xcode Command Line Tools（`xcode-select --install`）以及 Rust（`brew install rustup`，然后 `rustup default stable` 和 `rustup target add aarch64-apple-darwin x86_64-apple-darwin`）。随后运行 `scripts/build.sh` 生成 `build/Foglio.app`，或运行 `scripts/package.sh` 生成磁盘映像 `build/Foglio-<版本>.dmg`。
+
+许可：MIT 或 Apache-2.0，任选其一。欢迎贡献。
