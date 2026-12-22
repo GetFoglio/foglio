@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/GetFoglio/foglio/releases/download/v1.0.3/Foglio-1.0.3.dmg"><b>Download Foglio 1.0.3</b></a> ·
-  <a href="https://getfoglio.app">getfoglio.app</a> ·
+  <a href="https://usefoglio.com">usefoglio.com</a> ·
   <a href="https://github.com/GetFoglio/foglio/releases">All releases</a>
 </p>
 
@@ -311,8 +311,8 @@ The app icon is generated in code; to regenerate `assets/icon-1024.png` and
   custom `NSView` grid tuned for fast scrolling over large sheets.
 - **`scripts/`** holds the build, packaging and icon scripts. The build uses plain `cargo` and
   `swiftc`; there is no Xcode project.
-- The website, [getfoglio.app](https://getfoglio.app), lives in its own repository:
-  [Acid236/foglio-site](https://github.com/Acid236/foglio-site).
+- The website, [usefoglio.com](https://usefoglio.com), lives outside this repository. An earlier
+  version of its code is in [Acid236/foglio-site](https://github.com/Acid236/foglio-site).
 
 ## Contributing
 
@@ -363,7 +363,7 @@ compatibile con Excel.
 
 Ultima versione: **1.0.3** ([scarica il DMG](https://github.com/GetFoglio/foglio/releases/download/v1.0.3/Foglio-1.0.3.dmg)).
 Copre i fogli di calcolo di tutti i giorni. Non supporta ancora tabelle pivot vere
-e file protetti da password, e non esegue le macro; tieni un backup dei file importanti. Sito: [getfoglio.app/it](https://getfoglio.app/it/).
+e file protetti da password, e non esegue le macro; tieni un backup dei file importanti. Sito (in inglese): [usefoglio.com](https://usefoglio.com).
 
 **Compilazione:** installa gli Xcode Command Line Tools (`xcode-select --install`) e Rust con
 Homebrew (`brew install rustup`, poi `rustup default stable` e
